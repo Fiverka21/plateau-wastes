@@ -1,0 +1,90 @@
+{
+  "type": "minecraft:max",
+  "argument1": {
+    "type": "minecraft:range_choice",
+    "input": "plateauwastes:tower_mask",
+    "max_exclusive": 1000000.0,
+    "min_inclusive": 0.00,
+    "when_in_range": {
+      "type": "minecraft:max",
+      "argument1": 0.0,
+      "argument2": {
+        "type": "minecraft:min",
+        "argument1": {
+          "type": "minecraft:y_clamped_gradient",
+          "from_value": -1.0,
+          "from_y": 60,
+          "to_value": 1.0,
+          "to_y": 88
+        },
+        "argument2": {
+          "type": "minecraft:y_clamped_gradient",
+            "from_value": 1.0,
+            "from_y": 104,
+            "to_value": -1.0,
+            "to_y": 144
+        }
+      }
+    },
+    "when_out_of_range": 0.0
+  },
+  "argument2": {
+    "type": "minecraft:max",
+    "argument1": {
+      "type": "minecraft:range_choice",
+      "input": "plateauwastes:tower_mask",
+      "max_exclusive": 1000000.0,
+      "min_inclusive": 0.05,
+      "when_in_range": {
+        "type": "minecraft:max",
+        "argument1": 0.0,
+        "argument2": {
+          "type": "minecraft:min",
+          "argument1": {
+            "type": "minecraft:y_clamped_gradient",
+            "from_value": -1.0,
+            "from_y": 90,
+            "to_value": 1.0,
+            "to_y": 120
+          },
+          "argument2": {
+            "type": "minecraft:y_clamped_gradient",
+            "from_value": 1.0,
+            "from_y": 250,
+            "to_value": -1.0,
+            "to_y": 280
+          }
+        }
+      },
+      "when_out_of_range": 0.0
+    },
+    "argument2": {
+      "type": "minecraft:range_choice",
+      "input": "plateauwastes:tower_mask",
+      "max_exclusive": 1000000.0,
+      "min_inclusive": 0.00,
+      "when_in_range": {
+        "type": "minecraft:max",
+        "argument1": 0.0,
+        "argument2": {
+          "type": "minecraft:min",
+          "argument1": {
+            "type": "minecraft:y_clamped_gradient",
+            "from_value": -1.0,
+            "from_y": 220,
+            "to_value": 1.0,
+            "to_y": 250
+          },
+          "argument2": {
+            "type": "minecraft:y_clamped_gradient",
+            "from_value": 1.0,
+            "from_y": 290,
+            "to_value": -1.0,
+            "to_y": 310
+          }
+        }
+      },
+      "when_out_of_range": 0.0
+    }
+  }
+}

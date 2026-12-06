@@ -1,0 +1,84 @@
+{
+  "type": "minecraft:overworld",
+  "generator": {
+    "type": "minecraft:noise",
+    "biome_source": {
+      "type": "minecraft:multi_noise",
+      "biomes": [
+        {
+          "parameters": {
+            "temperature": {"min": -1.0, "max": 1.0},
+            "humidity": {"min": -1.0, "max": 1.0},
+            "continentalness": {"min": -1.0, "max": 1.0},
+            "erosion": {"min": -1.0, "max": 1.0},
+            "depth": {"min": -2.0, "max": -1.01},
+            "weirdness": {"min": -1.0, "max": 1.0},
+            "offset": 0.0
+          },
+          "biome": "plateauwastes:wasteland"
+        },
+        {
+          "parameters": {
+            "temperature": {"min": -1.0, "max": -0.45},
+            "humidity": {"min": -1.0, "max": 1.0},
+            "continentalness": {"min": -1.0, "max": 1.0},
+            "erosion": {"min": -1.0, "max": 1.0},
+            "depth": {"min": -1.0, "max": 2.0},
+            "weirdness": {"min": -1.0, "max": 1.0},
+            "offset": 0.0
+          },
+          "biome": "minecraft:snowy_plains"
+        },
+        {
+          "parameters": {
+            "temperature": {"min": -0.45, "max": -0.15},
+            "humidity": {"min": -1.0, "max": 1.0},
+            "continentalness": {"min": -1.0, "max": 1.0},
+            "erosion": {"min": -1.0, "max": 1.0},
+            "depth": {"min": -1.0, "max": 2.0},
+            "weirdness": {"min": -1.0, "max": 1.0},
+            "offset": 0.0
+          },
+          "biome": "minecraft:taiga"
+        },
+        {
+          "parameters": {
+            "temperature": {"min": -0.15, "max": 0.2},
+            "humidity": {"min": -1.0, "max": 1.0},
+            "continentalness": {"min": -1.0, "max": 1.0},
+            "erosion": {"min": -1.0, "max": 1.0},
+            "depth": {"min": -1.0, "max": 2.0},
+            "weirdness": {"min": -1.0, "max": 1.0},
+            "offset": 0.0
+          },
+          "biome": "minecraft:plains"
+        },
+        {
+          "parameters": {
+            "temperature": {"min": 0.2, "max": 0.55},
+            "humidity": {"min": -1.0, "max": 1.0},
+            "continentalness": {"min": -1.0, "max": 1.0},
+            "erosion": {"min": -1.0, "max": 1.0},
+            "depth": {"min": -1.0, "max": 2.0},
+            "weirdness": {"min": -1.0, "max": 1.0},
+            "offset": 0.0
+          },
+          "biome": "minecraft:forest"
+        },
+        {
+          "parameters": {
+            "temperature": {"min": 0.55, "max": 1.0},
+            "humidity": {"min": -1.0, "max": 1.0},
+            "continentalness": {"min": -1.0, "max": 1.0},
+            "erosion": {"min": -1.0, "max": 1.0},
+            "depth": {"min": -1.0, "max": 2.0},
+            "weirdness": {"min": -1.0, "max": 1.0},
+            "offset": 0.0
+          },
+          "biome": "minecraft:desert"
+        }
+      ]
+    },
+    "settings": "minecraft:overworld"
+  }
+}
