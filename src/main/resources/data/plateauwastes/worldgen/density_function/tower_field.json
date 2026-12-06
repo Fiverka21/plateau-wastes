@@ -4,7 +4,7 @@
     "type": "minecraft:range_choice",
     "input": "plateauwastes:tower_mask",
     "max_exclusive": 1000000.0,
-    "min_inclusive": 0.00,
+    "min_inclusive": 0.15,
     "when_in_range": {
       "type": "minecraft:max",
       "argument1": 0.0,
@@ -34,7 +34,7 @@
       "type": "minecraft:range_choice",
       "input": "plateauwastes:tower_mask",
       "max_exclusive": 1000000.0,
-      "min_inclusive": 0.05,
+      "min_inclusive": 0.20,
       "when_in_range": {
         "type": "minecraft:max",
         "argument1": 0.0,
@@ -62,7 +62,7 @@
       "type": "minecraft:range_choice",
       "input": "plateauwastes:tower_mask",
       "max_exclusive": 1000000.0,
-      "min_inclusive": 0.00,
+      "min_inclusive": 0.15,
       "when_in_range": {
         "type": "minecraft:max",
         "argument1": 0.0,
