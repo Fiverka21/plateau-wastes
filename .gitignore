@@ -1,0 +1,45 @@
+### Gradle ###
+.gradle/
+build/
+repo/
+
+### IntelliJ IDEA ###
+.idea/
+*.iws
+*.iml
+*.ipr
+out/
+
+.run/
+
+### Eclipse ###
+.apt_generated
+.classpath
+.eclipse/
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+bin/
+
+### VS Code ###
+.vscode/
+
+### Generated and local development files ###
+**/src/generated/**/.cache/
+*.class
+*.log
+hs_err_pid*.log
+
+### Local configuration and secrets ###
+.env
+.env.*
+!.env.example
+
+### OS files ###
+.DS_Store
+Thumbs.db
+
+### Minecraft Modding ###
+run/
