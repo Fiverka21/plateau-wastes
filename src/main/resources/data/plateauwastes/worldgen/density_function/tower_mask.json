@@ -3,7 +3,7 @@
   "argument1": {
     "type": "minecraft:noise",
     "noise": "plateauwastes:plateau_shape",
-      "xz_scale": 1.20,
+      "xz_scale": 0.90,
     "y_scale": 0.0
   },
   "argument2": {
@@ -14,14 +14,14 @@
       "argument1": {
         "type": "minecraft:y_clamped_gradient",
         "from_value": 0.0,
-        "from_y": 210,
+        "from_y": 170,
         "to_value": 1.0,
-        "to_y": 270
+        "to_y": 230
       },
       "argument2": {
         "type": "minecraft:noise",
         "noise": "plateauwastes:plateau_edge",
-        "xz_scale": 1.44,
+        "xz_scale": 1.08,
         "y_scale": 0.05
       }
     }

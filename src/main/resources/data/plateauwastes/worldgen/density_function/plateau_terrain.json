@@ -1,0 +1,5 @@
+{
+  "type": "minecraft:add",
+  "argument1": "plateauwastes:tower_field",
+  "argument2": "plateauwastes:wasteland_terrain"
+}

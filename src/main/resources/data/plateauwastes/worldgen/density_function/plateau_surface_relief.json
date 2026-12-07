@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:mul",
+  "argument1": 0.55,
+  "argument2": {
+    "type": "minecraft:noise",
+    "noise": "plateauwastes:plateau_relief",
+    "xz_scale": 0.45,
+    "y_scale": 0.01
+  }
+}

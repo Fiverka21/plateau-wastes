@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:range_choice",
+  "input": "minecraft:y",
+  "max_exclusive": 80.0,
+  "min_inclusive": -1000000.0,
+  "when_in_range": {
+    "type": "minecraft:mul",
+    "argument1": 0.20,
+    "argument2": {
+      "type": "minecraft:noise",
+      "noise": "plateauwastes:wasteland_relief",
+      "xz_scale": 0.45,
+      "y_scale": 0.02
+    }
+  },
+  "when_out_of_range": 0.0
+}
