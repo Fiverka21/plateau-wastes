@@ -4,13 +4,26 @@
   "max_exclusive": 80.0,
   "min_inclusive": -1000000.0,
   "when_in_range": {
-    "type": "minecraft:mul",
-    "argument1": 0.20,
+    "type": "minecraft:add",
+    "argument1": {
+      "type": "minecraft:mul",
+      "argument1": 0.24,
+      "argument2": {
+        "type": "minecraft:noise",
+        "noise": "plateauwastes:wasteland_relief",
+        "xz_scale": 0.45,
+        "y_scale": 0.02
+      }
+    },
     "argument2": {
-      "type": "minecraft:noise",
-      "noise": "plateauwastes:wasteland_relief",
-      "xz_scale": 0.45,
-      "y_scale": 0.02
+      "type": "minecraft:mul",
+      "argument1": 0.06,
+      "argument2": {
+        "type": "minecraft:noise",
+        "noise": "plateauwastes:wasteland_detail",
+        "xz_scale": 1.15,
+        "y_scale": 0.03
+      }
     }
   },
   "when_out_of_range": 0.0

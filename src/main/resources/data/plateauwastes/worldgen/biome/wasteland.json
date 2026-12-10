@@ -38,6 +38,7 @@
       "minecraft:amethyst_geode"
     ],
     [
+      "plateauwastes:fossil",
       "minecraft:monster_room",
       "minecraft:monster_room_deep"
     ],
@@ -84,7 +85,8 @@
       "plateauwastes:sparse_grass",
       "plateauwastes:sparse_dead_bush",
       "plateauwastes:sparse_cactus",
-      "plateauwastes:sparse_dead_tree"
+      "plateauwastes:sparse_dead_tree",
+      "plateauwastes:large_dead_tree"
     ],
     [
       "minecraft:freeze_top_layer"
