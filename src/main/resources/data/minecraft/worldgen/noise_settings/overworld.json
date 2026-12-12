@@ -26,7 +26,7 @@
         "from_value": 1,
         "from_y": -64,
         "to_value": 0,
-        "to_y": 80
+        "to_y": 32
       },
       "argument2": "plateauwastes:plateau_terrain"
     },
@@ -39,7 +39,7 @@
         "from_value": 1,
         "from_y": -64,
         "to_value": 0,
-        "to_y": 80
+        "to_y": 32
       },
       "argument2": "plateauwastes:plateau_terrain"
     },

@@ -10,7 +10,7 @@
       "argument1": {
         "type": "minecraft:range_choice",
         "input": "minecraft:y",
-        "max_exclusive": 80.0,
+        "max_exclusive": 32.0,
         "min_inclusive": 60.0,
         "when_in_range": 1.0,
         "when_out_of_range": 0.0
